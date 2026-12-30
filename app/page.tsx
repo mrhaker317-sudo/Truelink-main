@@ -1,4 +1,3 @@
-import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight, BarChart3, Link2, ShieldCheck, Wallet } from 'lucide-react';
 import { TopNav } from '@/components/top-nav';
@@ -12,149 +11,85 @@ export default async function HomePage() {
       <TopNav />
 
       <main className="flex-1">
-        {/* Hero Split */}
+        {/* Hero Section */}
         <section className="bg-white border-b border-slate-200">
           <div className="max-w-6xl mx-auto px-6 py-16 lg:py-20">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
-              <div className="lg:col-span-6 flex flex-col justify-center">
-                <p className="text-sm font-medium text-emerald-700 mb-4">
-                  Publisher Link Monetization
-                </p>
-                <h1 className="font-display text-4xl sm:text-5xl font-bold tracking-tight text-slate-900 leading-[1.1] [text-wrap:balance]">
-                  Turn every shared link into measurable revenue.
-                </h1>
-                <p className="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
-                  Generate fast 6-character short URLs, monitor verified visitor
-                  traffic in real time, and withdraw your earnings via bKash,
-                  Nagad, or USDT TRC20.
-                </p>
-                <div className="mt-8 flex flex-wrap items-center gap-4">
-                  <Link
-                    href="/signup"
-                    className="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-white bg-emerald-700 hover:bg-emerald-800 rounded-md transition-colors whitespace-nowrap shrink-0"
-                  >
-                    Create Free Account
-                    <ArrowRight className="w-4 h-4" />
-                  </Link>
-                  <Link
-                    href="/login"
-                    className="inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-slate-700 hover:text-slate-900 border border-slate-300 hover:border-slate-400 rounded-md transition-colors whitespace-nowrap shrink-0"
-                  >
-                    Sign In
-                  </Link>
+            <div className="max-w-3xl">
+              <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-slate-900 leading-[1.1] [text-wrap:balance]">
+                Shorten Links &amp;{' '}
+                <span className="text-emerald-600">Earn Money</span>
+              </h1>
+              <p className="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+                Turn your long links into short URLs, share them anywhere, and
+                get paid for every visitor.
+              </p>
+              <div className="mt-8 flex flex-wrap items-center gap-4">
+                <Link
+                  href="/signup"
+                  className="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-white bg-emerald-700 hover:bg-emerald-800 rounded-md transition-colors whitespace-nowrap shrink-0"
+                >
+                  Create Free Account
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+                <Link
+                  href="/login"
+                  className="inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-slate-700 hover:text-slate-900 border border-slate-300 hover:border-slate-400 rounded-md transition-colors whitespace-nowrap shrink-0"
+                >
+                  Sign In
+                </Link>
+              </div>
+            </div>
+
+            {/* 3 cards moved up in place of the hero image and 4 metrics */}
+            <div className="mt-14 pt-10 border-t border-slate-200 grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div className="bg-slate-50 border border-slate-200 rounded-lg p-6">
+                <div className="flex items-center justify-between mb-6">
+                  <span className="font-mono text-xs font-medium text-slate-500">
+                    01
+                  </span>
+                  <Link2 className="w-5 h-5 text-emerald-700" />
                 </div>
+                <h3 className="font-display text-lg font-semibold text-slate-900">
+                  Shorten any URL
+                </h3>
+                <p className="mt-2 text-sm text-slate-600 leading-relaxed">
+                  Paste a destination link in your dashboard to generate a unique
+                  6-character Base62 short URL backed by persistent storage and fast
+                  edge caching.
+                </p>
               </div>
 
-              <div className="lg:col-span-6 relative min-h-[280px] lg:min-h-[380px] rounded-lg overflow-hidden border border-slate-200 bg-slate-100">
-                <Image
-                  src="/images/hero-publisher-desk.jpg"
-                  alt="Minimalist publisher workspace desk with silver laptop and emerald glass prism"
-                  fill
-                  priority
-                  referrerPolicy="no-referrer"
-                  className="object-cover"
-                />
+              <div className="bg-slate-50 border border-slate-200 rounded-lg p-6">
+                <div className="flex items-center justify-between mb-6">
+                  <span className="font-mono text-xs font-medium text-slate-500">
+                    02
+                  </span>
+                  <BarChart3 className="w-5 h-5 text-emerald-700" />
+                </div>
+                <h3 className="font-display text-lg font-semibold text-slate-900">
+                  Track verified clicks
+                </h3>
+                <p className="mt-2 text-sm text-slate-600 leading-relaxed">
+                  Monitor total visits, valid paid clicks, and per-link earnings
+                  in one tabular overview designed for fast daily scanning.
+                </p>
               </div>
-            </div>
 
-            {/* 4-column metric strip below hero split */}
-            <div className="mt-14 pt-8 border-t border-slate-200 grid grid-cols-2 lg:grid-cols-4 gap-8">
-              <div>
-                <p className="font-mono text-2xl sm:text-3xl font-semibold text-slate-900 tabular-nums">
-                  $14.50
-                </p>
-                <p className="mt-1 text-sm text-slate-600">
-                  Peak Tier-1 CPM per 1,000 views
-                </p>
-              </div>
-              <div>
-                <p className="font-mono text-2xl sm:text-3xl font-semibold text-slate-900 tabular-nums">
-                  $2.00
-                </p>
-                <p className="mt-1 text-sm text-slate-600">
-                  Minimum bKash &amp; Nagad payout
+              <div className="bg-slate-50 border border-slate-200 rounded-lg p-6">
+                <div className="flex items-center justify-between mb-6">
+                  <span className="font-mono text-xs font-medium text-slate-500">
+                    03
+                  </span>
+                  <Wallet className="w-5 h-5 text-emerald-700" />
+                </div>
+                <h3 className="font-display text-lg font-semibold text-slate-900">
+                  Withdraw locally or globally
+                </h3>
+                <p className="mt-2 text-sm text-slate-600 leading-relaxed">
+                  Request payouts directly to your bKash, Nagad, or USDT TRC20
+                  wallet with clear status tracking from pending to paid.
                 </p>
               </div>
-              <div>
-                <p className="font-mono text-2xl sm:text-3xl font-semibold text-slate-900 tabular-nums">
-                  6 chars
-                </p>
-                <p className="mt-1 text-sm text-slate-600">
-                  Compact Base62 short link format
-                </p>
-              </div>
-              <div>
-                <p className="font-mono text-2xl sm:text-3xl font-semibold text-slate-900 tabular-nums">
-                  24h
-                </p>
-                <p className="mt-1 text-sm text-slate-600">
-                  Unique IP validation window
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* How It Works */}
-        <section id="how-it-works" className="max-w-6xl mx-auto px-6 py-20">
-          <div className="max-w-2xl">
-            <h2 className="font-display text-3xl font-bold tracking-tight text-slate-900 [text-wrap:balance]">
-              Built around three clean publishing steps
-            </h2>
-            <p className="mt-3 text-base text-slate-600">
-              Everything publishers need to shorten, track, and cash out links
-              without cluttered dashboards.
-            </p>
-          </div>
-
-          <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="bg-white border border-slate-200 rounded-lg p-6">
-              <div className="flex items-center justify-between mb-6">
-                <span className="font-mono text-xs font-medium text-slate-500">
-                  01
-                </span>
-                <Link2 className="w-5 h-5 text-emerald-700" />
-              </div>
-              <h3 className="font-display text-lg font-semibold text-slate-900">
-                Shorten any URL
-              </h3>
-              <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-                Paste a destination link in your dashboard to generate a unique
-                6-character Base62 short URL backed by persistent storage and fast
-                edge caching.
-              </p>
-            </div>
-
-            <div className="bg-white border border-slate-200 rounded-lg p-6">
-              <div className="flex items-center justify-between mb-6">
-                <span className="font-mono text-xs font-medium text-slate-500">
-                  02
-                </span>
-                <BarChart3 className="w-5 h-5 text-emerald-700" />
-              </div>
-              <h3 className="font-display text-lg font-semibold text-slate-900">
-                Track verified clicks
-              </h3>
-              <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-                Monitor total visits, valid paid clicks, and per-link earnings
-                in one tabular overview designed for fast daily scanning.
-              </p>
-            </div>
-
-            <div className="bg-white border border-slate-200 rounded-lg p-6">
-              <div className="flex items-center justify-between mb-6">
-                <span className="font-mono text-xs font-medium text-slate-500">
-                  03
-                </span>
-                <Wallet className="w-5 h-5 text-emerald-700" />
-              </div>
-              <h3 className="font-display text-lg font-semibold text-slate-900">
-                Withdraw locally or globally
-              </h3>
-              <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-                Request payouts directly to your bKash, Nagad, or USDT TRC20
-                wallet with clear status tracking from pending to paid.
-              </p>
             </div>
           </div>
         </section>
@@ -289,7 +224,7 @@ export default async function HomePage() {
 
       <footer className="bg-white border-t border-slate-200">
         <div className="max-w-6xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-600">
-          <p className="font-display font-bold text-slate-900">LinkMint</p>
+          <p className="font-display font-bold text-slate-900">TrueLink</p>
           <div className="flex items-center gap-6">
             <Link href="#rates" className="hover:text-slate-900 transition-colors">
               Rates

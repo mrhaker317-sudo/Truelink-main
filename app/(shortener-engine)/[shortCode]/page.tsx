@@ -30,7 +30,7 @@ export default async function ShortLinkPreviewPage(props: {
             href="/"
             className="font-display text-xl font-bold tracking-tight text-slate-900"
           >
-            LinkMint
+            TrueLink
           </Link>
           <Link
             href="/dashboard"

@@ -56,7 +56,7 @@ export default function LoginPage() {
             href="/"
             className="font-display text-xl font-bold tracking-tight text-slate-900 whitespace-nowrap"
           >
-            LinkMint
+            TrueLink
           </Link>
           <Link
             href="/signup"
@@ -149,7 +149,7 @@ export default function LoginPage() {
           </form>
 
           <p className="mt-6 text-sm text-slate-600 text-center">
-            New to LinkMint?{' '}
+            New to TrueLink?{' '}
             <Link
               href="/signup"
               className="font-semibold text-emerald-700 hover:text-emerald-800"

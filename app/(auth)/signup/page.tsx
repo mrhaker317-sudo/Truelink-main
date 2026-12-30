@@ -71,7 +71,7 @@ export default function SignupPage() {
             href="/"
             className="font-display text-xl font-bold tracking-tight text-slate-900 whitespace-nowrap"
           >
-            LinkMint
+            TrueLink
           </Link>
           <Link
             href="/login"

@@ -25,18 +25,18 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'LinkMint — Monetized URL Shortener for Publishers',
+  title: 'TrueLink — Monetized URL Shortener for Publishers',
   description:
     'Shorten links into clean 6-character URLs, track verified clicks, and withdraw earnings via bKash, Nagad, or USDT.',
   openGraph: {
-    title: 'LinkMint — Monetized URL Shortener for Publishers',
+    title: 'TrueLink — Monetized URL Shortener for Publishers',
     description:
       'Shorten links into clean 6-character URLs, track verified clicks, and withdraw earnings via bKash, Nagad, or USDT.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'LinkMint — Monetized URL Shortener for Publishers',
+    title: 'TrueLink — Monetized URL Shortener for Publishers',
     description:
       'Shorten links into clean 6-character URLs, track verified clicks, and withdraw earnings via bKash, Nagad, or USDT.',
   },

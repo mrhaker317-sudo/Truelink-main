@@ -50,7 +50,7 @@ export default function DashboardLayout({
       <div className="min-h-screen bg-slate-50 flex items-center justify-center px-6">
         <div className="w-full max-w-sm bg-white border border-slate-200 rounded-lg p-8 text-center">
           <p className="font-display text-lg font-bold text-slate-900">
-            LinkMint
+            TrueLink
           </p>
           <p className="mt-2 text-sm text-slate-600">
             {isLoading ? 'Loading your workspace...' : 'Redirecting to sign in...'}
@@ -67,7 +67,7 @@ export default function DashboardLayout({
           href="/"
           className="font-display text-xl font-bold tracking-tight text-slate-900 whitespace-nowrap"
         >
-          LinkMint
+          TrueLink
         </Link>
         <button
           type="button"
