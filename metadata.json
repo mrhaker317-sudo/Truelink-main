@@ -1,0 +1,8 @@
+{
+  "name": "LinkMint",
+  "description": "Ad-monetized URL shortener and publisher earnings dashboard with instant 6-character short links, analytics, and bKash, Nagad, and USDT payouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
